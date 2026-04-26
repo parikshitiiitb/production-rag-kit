@@ -1,0 +1,31 @@
+# Default RAG pipeline configuration
+embedder:
+  provider: local               # local | openai
+  model: all-MiniLM-L6-v2
+
+chunker:
+  similarity_threshold: 0.35
+  min_chunk_size: 100
+  max_chunk_size: 1500
+
+retriever:
+  weaviate_url: http://localhost:8080
+  top_k: 5
+  hybrid_alpha: 0.75            # 1.0 = pure vector, 0.0 = pure BM25
+  score_threshold: 0.0
+
+generator:
+  model: gpt-4o-mini
+  temperature: 0.0
+  max_tokens: 1024
+  latency_budget_ms: 5000
+
+validator:
+  model: cross-encoder/nli-deberta-v3-base
+  threshold: 0.72
+  skip: false
+
+server:
+  host: 0.0.0.0
+  port: 8080
+  workers: 2
