@@ -1,0 +1,54 @@
+# Acme Corp — Customer Service Policy
+## Version 2.4 | Last updated: January 2025
+
+---
+
+## 1. Refund Policy
+
+Customers may request a full refund within 30 days of purchase. Refunds are issued to the original payment method within 5–7 business days. Items must be returned in their original condition. Digital products are non-refundable once downloaded.
+
+Partial refunds may be granted for partially used subscription periods at the discretion of our customer service team. Refund requests must be submitted via email to support@acme.com with the order number and reason for return.
+
+---
+
+## 2. Shipping Policy
+
+Standard shipping is available on all orders within the continental United States. Free shipping applies to orders over $50. Expedited shipping is available for an additional fee of $12.99. International shipping is available to select countries; duties and taxes are the customer's responsibility.
+
+Estimated delivery times: Standard 5–7 business days, Expedited 2–3 business days. We are not responsible for delays caused by customs or carrier issues.
+
+---
+
+## 3. Warranty
+
+All hardware products carry a 12-month limited warranty against manufacturing defects. The warranty does not cover damage caused by misuse, accidents, or unauthorised modifications. Software products carry a 90-day warranty on functionality.
+
+To make a warranty claim, contact support@acme.com with proof of purchase and a description of the defect. We will arrange for repair or replacement at no charge within the warranty period.
+
+---
+
+## 4. Data Privacy
+
+We collect personal data including name, email address, and purchase history to process orders and improve our service. We do not sell personal data to third parties. Data is retained for 3 years after the last transaction. Customers may request deletion of their data by emailing privacy@acme.com.
+
+We use industry-standard encryption (TLS 1.3) to protect data in transit. Data at rest is encrypted using AES-256.
+
+---
+
+## 5. Customer Support
+
+Our support team is available Monday through Friday, 9 AM – 6 PM EST. Support is available via email (support@acme.com) and live chat on our website. Phone support is available for Enterprise customers only.
+
+Target response times: Email — 24 hours, Live chat — under 5 minutes during business hours. Enterprise customers have a dedicated account manager with a 4-hour SLA.
+
+---
+
+## 6. Acceptable Use
+
+Our service may not be used for illegal activities, spam, automated scraping, or resale without prior written consent. Accounts found in violation will be suspended without refund. Three warnings will be issued for minor violations before suspension.
+
+---
+
+## 7. Governing Law
+
+This policy is governed by the laws of the State of Delaware, United States. Disputes shall be resolved through binding arbitration under the American Arbitration Association rules.

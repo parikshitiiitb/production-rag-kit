@@ -1,0 +1,33 @@
+# Production overrides — applied on top of default.yaml
+# Lower thresholds, larger batches, stricter NLI
+
+embedder:
+  provider: openai
+  model: text-embedding-3-small
+
+chunker:
+  similarity_threshold: 0.40     # Tighter in prod — smaller, denser chunks
+  min_chunk_size: 150
+  max_chunk_size: 1200
+
+retriever:
+  weaviate_url: ${WEAVIATE_URL}
+  top_k: 8
+  hybrid_alpha: 0.80
+  score_threshold: 0.30
+
+generator:
+  model: gpt-4o
+  temperature: 0.0
+  max_tokens: 1024
+  latency_budget_ms: 4000
+
+validator:
+  model: cross-encoder/nli-deberta-v3-base
+  threshold: 0.75              # Stricter in prod
+  skip: false
+
+server:
+  host: 0.0.0.0
+  port: 8080
+  workers: 4
